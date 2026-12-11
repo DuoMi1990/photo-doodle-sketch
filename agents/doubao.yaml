@@ -1,0 +1,7 @@
+interface:
+  display_name: "照片涂鸦线稿"
+  short_description: "把任意照片变成「角落小照片 + 黑白简笔涂鸦」单张合成图"
+  default_prompt: "使用 $photo-doodle-sketch 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
